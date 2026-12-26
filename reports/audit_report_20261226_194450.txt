@@ -1,0 +1,131 @@
+====================================
+       LINUX SYSTEM AUDIT
+====================================
+
+SYSTEM INFORMATION
+------------------
+Hostname: DESKTOP-G9KK712
+Current user: kibet
+Date: Sat Dec 26 19:44:50 EAT 2026
+Operating system: Linux
+Kernel version: 6.18.58.1-microsoft-standard-WSL2
+Uptime: up 50 minutes
+
+USER INFORMATION
+----------------
+Current user: kibet
+
+Available user accounts:
+root
+daemon
+bin
+sys
+sync
+games
+man
+lp
+mail
+news
+uucp
+proxy
+www-data
+backup
+list
+irc
+_apt
+nobody
+systemd-network
+dhcpcd
+messagebus
+syslog
+systemd-resolve
+_chrony
+landscape
+polkitd
+kibet
+mercy
+
+FILE AND DIRECTORY INFORMATION
+------------------------------
+Project directory exists.
+drwxr-xr-x 7 kibet kibet 4096 Dec 26 19:32 /home/kibet/linux_audit_project
+
+Project files:
+/home/kibet/linux_audit_project/scripts/variables_scripts.sh
+/home/kibet/linux_audit_project/scripts/loops.sh
+/home/kibet/linux_audit_project/scripts/acount_checer.sh
+/home/kibet/linux_audit_project/scripts/first_script.sh
+/home/kibet/linux_audit_project/scripts/system_audit.sh
+/home/kibet/linux_audit_project/scripts/user_info.sh
+/home/kibet/linux_audit_project/scripts/access_checker.sh
+/home/kibet/linux_audit_project/reports/audit_report_20261226_194450.txt
+/home/kibet/linux_audit_project/data/users.txt
+/home/kibet/linux_audit_project/data/company_backup.txt
+/home/kibet/linux_audit_project/data/file_list.txt
+/home/kibet/linux_audit_project/data/company.txt
+/home/kibet/linux_audit_project/data/processes.txt
+/home/kibet/linux_audit_project/data/system.txt
+/home/kibet/linux_audit_project/data/user.txt
+/home/kibet/linux_audit_project/.git/index
+/home/kibet/linux_audit_project/.git/info/exclude
+/home/kibet/linux_audit_project/.git/description
+/home/kibet/linux_audit_project/.git/HEAD
+/home/kibet/linux_audit_project/.git/hooks/update.sample
+/home/kibet/linux_audit_project/.git/hooks/applypatch-msg.sample
+/home/kibet/linux_audit_project/.git/hooks/push-to-checkout.sample
+/home/kibet/linux_audit_project/.git/hooks/pre-push.sample
+/home/kibet/linux_audit_project/.git/hooks/pre-receive.sample
+/home/kibet/linux_audit_project/.git/hooks/pre-rebase.sample
+/home/kibet/linux_audit_project/.git/hooks/fsmonitor-watchman.sample
+/home/kibet/linux_audit_project/.git/hooks/pre-merge-commit.sample
+/home/kibet/linux_audit_project/.git/hooks/pre-commit.sample
+/home/kibet/linux_audit_project/.git/hooks/pre-applypatch.sample
+/home/kibet/linux_audit_project/.git/hooks/sendemail-validate.sample
+/home/kibet/linux_audit_project/.git/hooks/commit-msg.sample
+/home/kibet/linux_audit_project/.git/hooks/post-update.sample
+/home/kibet/linux_audit_project/.git/hooks/prepare-commit-msg.sample
+/home/kibet/linux_audit_project/.git/config
+/home/kibet/linux_audit_project/.git/objects/b4/c3d462bbb38d1014a4065a3a50ade4410102cc
+/home/kibet/linux_audit_project/.git/objects/6a/1d51b99664441334e59c04b20719830b37a8ea
+/home/kibet/linux_audit_project/.git/objects/cb/8a51cbfddef704cdbba785af781a25ae7a9f45
+/home/kibet/linux_audit_project/.git/objects/5a/8d4314908556fd28ac6692180e52776600465b
+/home/kibet/linux_audit_project/.git/objects/b2/8d38a33189043902ea9b9045ee84db4cabca9f
+/home/kibet/linux_audit_project/.git/objects/12/319e8ec634782db58bb50d7db8b718a8f71d5c
+/home/kibet/linux_audit_project/.git/objects/de/1bcfd7682a0285ea8b440e88a2d27e44656795
+/home/kibet/linux_audit_project/.git/objects/46/90a4c0cf80574bbb021d5fdd1944c8378695ab
+/home/kibet/linux_audit_project/.git/objects/ad/cac4b3e733081363c7486bd9269808f16c4abc
+/home/kibet/linux_audit_project/.git/objects/6b/9b70813ace7cb753a0d2bd1cd2e3589081f5fe
+/home/kibet/linux_audit_project/.git/objects/92/593bce921283ec80fe74e586913cafca609694
+/home/kibet/linux_audit_project/.git/objects/34/240bad6a047be0b30a937d16d9cc0afbe1bbd5
+/home/kibet/linux_audit_project/.git/objects/e6/9de29bb2d1d6434b8b29ae775ad8c2e48c5391
+/home/kibet/linux_audit_project/.git/objects/55/f4f866afcb2553f83c51d4642aaf909af61fd0
+/home/kibet/linux_audit_project/src/system_audit.py
+
+RUNNING PROCESSES
+-----------------
+    PID    PPID USER     %CPU %MEM STAT COMMAND
+   4916    4903 kibet     100  0.1 R+   ps
+   2677     837 kibet     7.0 13.3 Sl+  MainThread
+   4903     151 kibet     4.5  0.1 S+   bash
+    904     837 kibet     4.4 13.5 Sl+  MainThread
+    837     833 kibet     1.5  5.9 Sl+  MainThread
+    905     837 kibet     0.8  6.2 Sl+  MainThread
+   1002     905 kibet     0.4  4.9 Sl+  copilot-runtime
+   2659    2658 kibet     0.3  2.1 Ssl+ MainThread
+   2644    2643 kibet     0.2  2.4 Ssl+ MainThread
+   2658    2655 root      0.1  0.0 S    Relay(2659)
+
+SECURITY INFORMATION
+--------------------
+Current user identity:
+uid=1000(kibet) gid=1000(kibet) groups=1000(kibet),4(adm),24(cdrom),27(sudo),30(dip),46(plugdev),100(users)
+
+Current user groups:
+kibet adm cdrom sudo dip plugdev users
+
+Project directory permissions:
+drwxr-xr-x 7 kibet kibet 4096 Dec 26 19:32 /home/kibet/linux_audit_project
+
+====================================
+          AUDIT COMPLETED
+====================================
